@@ -1,4 +1,4 @@
-# 🔥 Auction Fever Simulator
+# Auction Fever Simulator
 
 > Generate 10 abstract artworks and watch 5 bot bidders fight for them.  
 > Watch how hype distorts price vs. “real” value — in real time.
